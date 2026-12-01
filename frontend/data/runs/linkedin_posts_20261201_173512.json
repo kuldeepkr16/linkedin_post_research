@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-01T17:34:36.096965",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "If you're running Patroni‑managed PostgreSQL HA clusters,\n start using a free web console to see what's happening in real time.\n The console gives you node status,\n replication lag,\n and failover history without installing extra agents.\n\nHighAvailabilityData just released a public console that connects to any Patroni cluster via its REST API.\n You only need to point it at your cluster's endpoint and the UI starts visualising the topology.\n\nAdd the console URL to your runbooks so on‑call engineers can quickly verify if a node is down or lagging.\n Because it’s hosted,\n there’s no need to maintain a separate monitoring stack.\n\nFor data teams that already use pgBouncer or other proxies,\n this adds visibility without extra cost.\n It’s a good reminder that sometimes the simplest tools are the most effective.\n\nGive the console a spin on a non‑production cluster and see how it fits your workflow.\n If it saves you a few minutes during an incident,\n it’s worth the effort.",
+      "image_prompt": "A sleek, modern web dashboard displayed on a laptop screen, showing a PostgreSQL HA cluster managed by Patroni. The interface includes a node map, replication lag bars, and failover event timeline, with clean lines, subtle colors, and a professional tech aesthetic.",
+      "key_topic": "Patroni console",
+      "source_article": "Show HN HighAvailabilityData  free console for Patroni PostgreSQL HA clusters",
+      "source_url": "https://www.highavailabilitydata.com/?lang=en"
+    },
+    {
+      "post_content": "When you let software act on your behalf, the first thing to protect is the flow of data.\n\nA single misplaced permission can expose sensitive information across multiple systems.\n\nAmazon recently launched a set of AI‑driven agents that automate calendar scheduling, email drafting, and document summarization, according to Ars Technica.\n\nThose agents illustrate the same trade‑off every organization faces: convenience versus control.\n\nAn AI agent is a specialized model that receives a task, calls other services, and returns a result.\n\nThink of it as a tiny worker that follows a script you define, but the script is hidden inside a large language model.\n\nTo keep that worker from overstepping, use a simple checklist.\n\n1. Identify the exact business task you want the agent to perform.\n\n2. List every data source the agent will read or write.\n\n3. Assign the minimum required permissions for each source.\n\n4. Test latency and cost on a small data set before scaling.\n\n5. Define a rollback procedure if the output is incorrect or insecure.\n\nFact: Amazon’s agents can read calendar events and send emails on your behalf.\n\nInterpretation: Without strict boundaries, any AI‑agent integration can become a data leak vector.\n\nApply the checklist before you add an AI layer to your own tools.\n\nA disciplined approach lets you reap productivity gains without sacrificing security.",
+      "image_prompt": "A modern office desk with a laptop screen showing floating icons representing AI agents, calendar, email, and document symbols; clean minimalist style, soft natural lighting, professional atmosphere, subtle digital overlays suggesting automation.",
+      "key_topic": "AI agent integration",
+      "source_article": "Amazon takes another shot at productivity software, this time with AI agents - Ars Technica",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOak9GaU1TRWJOcW9PSDJpX21ENm1LZXpPYU1rUnV6NWFUVzlCUm56WUNaT1piNWp4aXJzMS1XS3g0Y3VFSWhVbWJUbG1VV3hhRmF4dnF5RktMZ01hS09XNVRGbllDR3pId0N3NlRuMUZraDh2WW93REVKMkdxUzlXTV8wMnFuOWxScnBLaU04aExJOWFIQ1QyRkY1R0ZRSkZNczBvN2xmYUg4S285TEJPYTJDUElqWktKdERHTFVDR1VZOTZMNzh6RmVZMA?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": [
+    {
+      "post_content": "Example: You submit a Spark job that joins a 10 GB sales table with a 2 GB product lookup table.\nSpark needs to keep intermediate data in memory while shuffling rows between executors.\nIf the executor memory is 8 GB,\nSpark splits it into storage and execution regions.\nThe storage region holds cached data and broadcast variables.\nThe execution region holds shuffle, join, and aggregation buffers.\n\nHere’s how the memory is allocated by default.\nSpark sets spark.memory.fraction to 0.6,\nso 60 % of the 8 GB (4.8 GB) is managed as unified memory.\nThe remaining 40 % (3.2 GB) is reserved for user code and JVM overhead.\nWithin the unified pool,\nspark.memory.storageFraction defaults to 0.5,\ngiving roughly 2.4 GB for storage and 2.4 GB for execution.\n\nKey points:\n- Unified memory lets Spark spill to disk when execution needs exceed its share.\n- Storage and execution compete;\ncached data can be evicted to make room for a large shuffle.\n- Tuning spark.memory.fraction and spark.memory.storageFraction can prevent out‑of‑memory errors.\n\nCommon mistake: assuming more executor memory automatically solves spills.\nIf you only increase the total memory but keep the fractions unchanged,\nthe execution pool may still be too small and the job will fail.\n\nRecommendation: start with the default fractions, monitor Spark UI for “Memory Store” and “Execution Memory” usage, then adjust only if you see consistent spilling.\nWhat memory fraction have you found works best for your workloads?",
+      "image_prompt": "A clean illustration of Apache Spark memory management showing an executor memory block split into two sections: storage region and execution region. Include a unified memory pool overlay, arrows indicating storage fraction and execution fraction, and a spill-to-disk arrow. Use a simple flat design with professional colors, no text, suitable for a technical article.",
+      "key_topic": "Apache Spark: Spark Memory Management",
+      "topic": "Apache Spark",
+      "concept": "Spark Memory Management",
+      "post_type": "concept"
+    }
+  ]
+}
