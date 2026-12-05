@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-05T10:09:42.326167",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "When you need fast similarity search on your data,\nconsider using a database that supports vector search natively.\nAzure HorizonDB just hit general availability,\nbringing vector search and AI functions right inside PostgreSQL.\nThat means you can store embeddings in a regular table\nand run nearest‑neighbor queries without a separate engine.\nThe platform handles indexing,\nquery planning,\nand scaling the same way it does for traditional columns.\nFor a data engineer, this removes a whole integration layer\nand reduces latency between the data store and the model.\nThink of a recommendation pipeline that reads user clicks,\nwrites feature vectors,\nand instantly finds similar items with a single SQL statement.\nYou also get built‑in functions for text embeddings\nand other AI workloads,\nso you don’t have to call external services for every transformation.\nThe result is a simpler architecture\nand lower operational cost.\nIf you’re building a search‑oriented product,\ntry provisioning HorizonDB and test the vector index on a sample dataset.\nYou’ll see how much quicker the end‑to‑end flow becomes.",
+      "image_prompt": "A sleek modern data center interior with glowing Azure logo panels, a stylized PostgreSQL elephant mascot, floating vector arrows representing embeddings, and subtle AI circuitry patterns, rendered in a clean futuristic digital art style.",
+      "key_topic": "Vector Search",
+      "source_article": "Azure HorizonDB reaches general availability with vector search and AI functions inside PostgreSQL - news.lavx.hu",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSy15bC1aNHJZRDA2QVp0Wk1sM2NvZjdFQUVTVkE1QjFQbGs0S3FISEEtNE5YaUxzZEhneE95LThHZ2dmSS1YYi1jRFZPcTJocDdEMktnY2Q5T3hKTlZETTN0ZnZvaGs3WHBocU11UzFwS1pGNkx0Vkh4TjlrSzFTa2xqZ1NrQ0ppenNUd0pEazdnQzN6cUxfUFZnYUZGdndESnhLRGZhM1JMZm9NTkttSzdwcWJDOVM4OWRRLVZMWW8wQld6MkE?oc=5"
+    },
+    {
+      "post_content": "Imagine you need to pull recent patent data for a market analysis,\nand you spend hours writing custom scrapers.\n\nNow picture the same task done in minutes with the Google Patents API in BigQuery,\nthanks to the new research guide from CASRAI.\n\nThe guide walks through the public dataset,\nshows the required SQL snippets,\nand explains how to filter by filing date or technology class.\n\nData professionals can start by linking the Patents view in BigQuery,\nrun a simple SELECT to list titles and abstracts,\nand then join with other public tables for citation analysis.\n\nBecause the data lives in BigQuery,\nthere is no need to manage download storage,\nand you can scale queries with familiar SQL.\n\nIf you are exploring competitive landscapes,\ntry the guide’s example that extracts the top assignees in a given sector.\nIt saves time and lets you focus on insight rather than data wrangling.\n\nGive the guide a look when your next research project needs patent intelligence.",
+      "image_prompt": "A modern office workspace with a large monitor displaying a BigQuery console showing patent data tables, a stylized Google Patents logo floating above, and a data engineer (gender neutral) looking thoughtfully at the screen, soft natural lighting, clean minimalistic design, high detail, digital illustration.",
+      "key_topic": "Google Patents API",
+      "source_article": "Google Patents API BigQuery Research Guide - CASRAI",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02UkdwblRlb2dpWDZJX3RaMlBZeFlSS3Y2clEyTVdTT0pRalB1UWRXYVNpaU9ST0M5TncwR0U1OWcwYTU2REg0S0RlU21HclN3YXBNT0RGSQ?oc=5"
+    },
+    {
+      "post_content": "As the global market for large‑language‑model (LLM) content filtering is expected to expand at a 25.6 % CAGR through 2030, leading firms such as Microsoft, Alphabet, OpenAI, Anthropic and Mistral AI are building robust safety layers. If you are adding a filter to your own LLM service, follow this practical checklist:\n\n1. **Define policy scope** – list content categories (e.g., hate speech, disallowed medical advice, illicit instructions) and the severity level for each.\n2. **Select a classification model** – use an open‑source toxic‑content detector or a fine‑tuned transformer that matches your latency requirements.\n3. **Integrate as pre‑processing** – run every user prompt through the classifier; reject or rewrite inputs that breach policy before they reach the generation engine.\n4. **Add a post‑generation safety check** – scan the model’s output with the same classifier; if a violation is detected, replace the response with a predefined safe fallback.\n5. **Establish a feedback loop** – log false positives/negatives, review them weekly, and retrain the classifier to reduce drift.\n\nApplying these steps creates a transparent, auditable pipeline that scales with the market’s rapid growth.",
+      "image_prompt": "A clean diagram showing an LLM content‑filtering pipeline: a user prompt passes through a pre‑processing classifier box, then enters the LLM generation engine, followed by a post‑generation safety‑check box, and finally a feedback loop arrow returning to the classifier for continuous retraining. Use simple icons and labeled arrows.",
+      "key_topic": "LLM content filtering",
+      "source_article": "Large Language Model LLM Content Filtering Global Market Report 2026  Capitalize on 25.6 CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI - Supply Chain Digital",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5udUJCZUh5UjBNUVhCd1ZzR2NOeWFDYlZzSmM2N0ptV1d1dlRBM3F3REpIekQ2Z1ZzaUY1bGd1aDh3MGFPRnJxSFd3RUNRak5hSGRRMnV1TUhmbW00bW1hcUZB?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": [
+    {
+      "post_content": "Imagine you just added a new reporting table to your database,\nand the first run of the nightly job takes twice as long as before.\nYou open psql,\nrun SELECT * FROM pg_stat_user_tables;\nand start reading the counters.\n\npg_stat_* views are like a dashboard that PostgreSQL updates automatically.\nThey give you live numbers about scans, rows fetched, and how often indexes are used.\nYou don’t need to add extra instrumentation,\nthe system does it for you.\n\nKey points to remember:\n- Each view focuses on a specific object type,\ntables, indexes, or functions,\nso pick the one that matches what you’re investigating.\n- The “seq_scan” and “idx_scan” columns let you see if the planner is choosing the right path,\nand the “n_tup_ins”, “n_tup_upd”, “n_tup_del” columns show write activity.\n- Values are cumulative since the last reset,\nso schedule regular resets with pg_stat_reset() when you want a clean slate.\n\nCommon mistake: looking only at pg_stat_activity for performance clues.\nThat view shows current sessions but not how often tables are scanned,\nso you can miss the real bottleneck.\n\nA simple rule that helps – check the relevant pg_stat view first,\nthen drill down with EXPLAIN if the numbers look off.\nWhat pg_stat view have you found most useful in your daily debugging?",
+      "image_prompt": "A clean, modern illustration of a PostgreSQL monitoring dashboard showing pg_stat_* views, with charts and table icons, in a professional office setting, flat design, soft colors.",
+      "key_topic": "PostgreSQL: pg_stat Monitoring Views",
+      "topic": "PostgreSQL",
+      "concept": "pg_stat Monitoring Views",
+      "post_type": "concept"
+    }
+  ]
+}
