@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-11T17:44:49.856141",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "When you let a single AI model handle every task, you quickly hit limits on cost, speed, and expertise.\n\nA recent update reported by Tech Build Africa notes that Google’s Gemini agent now lets businesses plug in Claude and OpenAI models alongside its own.\n\nThe lesson is simple: treat each model as a specialized tool, not a universal solution.\n\nIn practice this means building an integration layer that routes requests based on the task’s characteristics.\n\nA quick checklist can help:\n\n1. List the core functions you need (e.g., summarisation, code generation, reasoning).\n\n2. Score available models on criteria such as accuracy, latency, and price for each function.\n\n3. Define routing rules – for example, send code‑related prompts to a model trained on programming data, and send creative writing to Claude.\n\n4. Implement monitoring to track cost per request and quality metrics.\n\n5. Set a fallback model for cases where the primary choice fails.\n\nFact: Google’s Gemini now supports external models, which makes this multi‑model approach technically feasible for many firms.\n\nInterpretation: By combining strengths, you can lower average token cost while preserving performance for high‑value tasks.\n\nStart by mapping your top three use cases, assign the model that best matches each, and test the routing logic before scaling.\n\nThis small shift can make your AI stack more resilient and economical.",
+      "image_prompt": "",
+      "recovered": true,
+      "source_article": "Google Expands Gemini AI Agent Capabilities To Businesses Worldwide, Adds Support For Claude And OpenAI Models - Tech Build Africa",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3Y0NoWlllNmZSMzNuOExINVNZdVFVR2M1QmlRVUxMQ0RZalJYSkc5SF8ta1FJekRWMjc3QlQ0Z19XUHk5UmlNLTFKaTBialQyUUIxeUd2YnptQS11TGxyY0FKWlVHQWMySllHQm1CSFdXVU1vUXR3VUhrRGs?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": [
+    {
+      "post_content": "Example: A reporting query pulls the last month’s sales totals from a large orders table.\nThe query selects order_id and total_amount where order_date >= current_date - interval '30 days'.\nBecause the table has millions of rows, a full scan would be slow.\nWe create a btree index on (order_date, total_amount) and notice PostgreSQL can use an index‑only scan.\nAn index‑only scan reads only the index pages, skipping the heap, as long as the needed columns are in the index and the visibility map is set.\n\nKey points:\n- The index must cover every column referenced in SELECT, WHERE, and ORDER BY.\n- The visibility map must be up‑to‑date; vacuuming keeps it accurate.\n- Index‑only scans shine on read‑heavy workloads with stable data.\n\nCommon mistake: Adding an index that doesn’t include all selected columns and expecting an index‑only scan.\nPostgreSQL then falls back to a regular index scan plus heap fetch, losing the performance gain.\n\nRecommendation: When you notice a query scanning many rows, check if a covering index and recent vacuum can turn it into an index‑only scan.\nHave you verified the visibility map for your critical indexes?",
+      "image_prompt": "A detailed illustration of a PostgreSQL index-only scan concept, showing a database table, a covering index, and arrows indicating the query reading only the index pages, with a vacuum process updating a visibility map, rendered in a clean technical style suitable for a professional audience.",
+      "key_topic": "PostgreSQL: Index-Only Scans Optimization",
+      "topic": "PostgreSQL",
+      "concept": "Index-Only Scans Optimization",
+      "post_type": "concept"
+    },
+    {
+      "post_content": "A common mistake is to treat the data contract as an after‑thought and let the API schema change on the fly.\n\nWhen the contract drifts,\n downstream consumers start failing\n and you spend hours chasing mismatched fields.\n\n**Example:** A reporting pipeline expects a JSON payload with `user_id` as a string,\n but the producer switches it to an integer without notifying anyone.\n\nTo avoid that,\n treat the contract like a contract – define it up front,\n version it,\n and enforce it at the API gateway.\n\nHere’s a quick checklist you can copy into your next project:\n\n- Define the schema in a shared format (Avro, JSON Schema, Protobuf) and store it in version control.\n- Publish the contract alongside the API docs and lock the version in the request headers.\n- Add automated tests that validate both producer and consumer against the contract on every build.\n\nA frequent slip is forgetting to version the contract,\n which makes breaking changes invisible until they hit production.\n\nMy rule of thumb: never release a data‑driven feature without a versioned contract and a test that proves compatibility.\n\nWhat versioning strategy has worked best for you?",
+      "image_prompt": "A clean, modern illustration showing a data engineer reviewing a JSON schema on a laptop, with version control icons (branch, commit) floating nearby, an API gateway symbol, and a checklist titled 'Data Contract Checklist' with three bullet points. Use a professional flat design style, muted blues and greens, and a subtle tech office background.",
+      "key_topic": "Data Engineering: Data Contracts and API Design",
+      "topic": "Data Engineering",
+      "concept": "Data Contracts and API Design",
+      "post_type": "concept"
+    }
+  ]
+}
