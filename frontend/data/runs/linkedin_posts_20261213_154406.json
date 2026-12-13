@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-13T15:42:00.991954",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "Make sure you schedule a maintenance window for your Cloud SQL instances that run Windows.\n\nGoogle announced a maintenance cycle that will affect those instances.\n\nThe update runs automatically and can cause brief pauses in connectivity.\n\nIf you don’t plan for it,\nqueries may fail during the window.\n\nA simple way to avoid surprise is to check the Cloud SQL console for the upcoming maintenance dates.\n\nAdd a custom maintenance window that matches your low‑traffic period.\n\nYou can also enable automated backups before the maintenance starts.\n\nThat way you have a restore point if anything goes wrong.\n\nFor teams that use Windows‑based databases,\nthe impact is usually short,\nbut it’s still worth testing your failover process.\n\nRun a quick health check after the maintenance window to confirm everything is back to normal.\n\nTreat this as a reminder to keep all cloud services under regular review.\n\nA proactive approach saves time and keeps your pipelines running smoothly.",
+      "image_prompt": "Illustration of a modern cloud data center with a stylized Google Cloud logo, interlocking gears, and a Windows logo overlay, representing scheduled maintenance on Cloud SQL instances, clean professional style.",
+      "key_topic": "Google Cloud SQL maintenance",
+      "source_article": "Brief  Google begins Cloud SQL maintenance for instances with configured windows - Daily Host News",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWmZyZXd0NlgyWVlmLW54MVBmMURkZDFGWlZETjFvWlAwTW5RdE1GVVNGUWxEVjE4bFZCTkVfSVg3ZUVpVlBPYjVSMVBaWjcta0xtZGZFSVFncmJRd0VBNWFXVUR6aHVwRloyQno0ZXhaU3R6R0x3NUN5blN1SXdybHhiS0xUZWo0UkRCNkZSNFN4VFUyVlFIRGRLbnhWa1pMSzhHVWQxNmZwaVJjQjZN?oc=5"
+    },
+    {
+      "post_content": "Imagine you are tasked with turning raw logs into a real‑time dashboard,\n you have a solid ETL framework,\n but the business asks for predictive insights next week.\n In the same project, you could try to cobble together a model yourself,\n or you could bring in a specialist consultancy that already has the pipelines and AI models ready to plug in.\n The difference shows up quickly.\n When you go it alone, you spend days cleaning data,\n you wrestle with model drift,\n you risk missing the deadline.\n With a partner like Analytics8, you get a pre‑built data mesh,\n you get guidance on feature engineering,\n you get a clear path to production.\n For data engineers, the practical takeaway is simple:\n assess where your expertise ends and where a focused AI consultancy can add value.\n Look for firms that can integrate with your existing stack,\n that provide reusable components,\n and that keep knowledge transfer in mind.\n If you find yourself stuck on the AI side of a project, consider a short engagement to jump‑start the work,\n then bring the solution back‑in‑house.\n That way you stay productive and you still learn from the experience.",
+      "image_prompt": "A modern data consultancy office interior, large screens displaying real‑time data pipelines and AI model visualizations, bright professional lighting, diverse team collaborating around a table, realistic style, focus on technology and teamwork, high detail.",
+      "key_topic": "Data consultancy",
+      "source_article": "Analytics8 - Data and AI Consultancy - yespress.io",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56cjU0bnJ6MURtVFQ1VXh0N3VCY1l3OE5uakUxbTJpZFhLcHJSVWNCR1RfNWEybmpBNUZIVmw4cWdjY0lOcG9nNlJRalFJZ0F6eklSOWNfdWtIOGJqenZuZGdES1lkb3kwdU5mZFFn?oc=5"
+    },
+    {
+      "post_content": "Choosing the right large‑language model (LLM) for a project often feels like picking between Claude, Gemini, and ChatGPT. A practical way to decide is to run a short checklist against your specific requirements:\n\n1. Output style – Do you need more conversational tone (Claude), tighter factual grounding (Gemini), or broad versatility (ChatGPT)?\n2. Latency and throughput – Test each model with a representative prompt and measure response time; pick the one that meets your performance SLA.\n3. Integration ecosystem – Verify the availability of SDKs, API limits, and existing connectors that match your tech stack.\n4. Cost per token – Estimate monthly usage and compare pricing models to stay within budget.\n5. Data privacy – Review each provider’s data handling policies to ensure compliance with your security standards.\n\nRun the same prompt through each model, record the results, and map them to the checklist. The model that consistently satisfies the most criteria is the one you should adopt for your use case.",
+      "image_prompt": "Three AI model icons labeled Claude, Gemini, and ChatGPT arranged side by side with a checklist overlay showing criteria like output style, latency, integration, cost, and privacy.",
+      "key_topic": "LLM selection checklist",
+      "source_article": "Claude vs Gemini vs ChatGPT Which One Should You Actually Use? - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6Xzl2a2JLbkVPWFBreTY3MjZsenNIWV9qTGxncUY5dmJNZ2pVNGZCNzB4TUpnY0VUVkV4MTNQUnlNT21lWWItTVN6bEpuMUY5dEVUdWdKQXIwdE91?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": []
+}
