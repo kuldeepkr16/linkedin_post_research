@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15T16:58:14.047045+00:00",
+  "updated_at": "2026-12-16T10:16:32.928303+00:00",
   "runs": [
+    {
+      "generated_at": "2026-12-16T15:45:59.344691",
+      "ai_provider": "groq",
+      "news_count": 2,
+      "concept_count": 0,
+      "total_count": 2,
+      "path": "data/runs/linkedin_posts_20261216_154632.json",
+      "filename": "linkedin_posts_20261216_154632.json"
+    },
     {
       "generated_at": "2026-12-15T22:27:25.590103",
       "ai_provider": "groq",
