@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-17T08:57:23.095339",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "When choosing an LLM for security‑related work, the biggest mistake is trusting a single headline score.\nA model might look impressive on one benchmark but fail in real‑world threat detection.\n\nFor example, CNBC reported that Google’s newest cyber‑focused model outperformed Anthropic and OpenAI on internal tests.\nThe article notes the claim but does not detail the exact datasets or metrics used.\n\nFact: Google says its model scored higher on their proprietary security benchmark.\nInterpretation: Without knowing the benchmark composition, the result tells us little about generalizability.\n\nA reliable evaluation framework starts with three steps.\nFirst, define the security task clearly—phishing detection, code review, or vulnerability scanning.\n\nSecond, select multiple public benchmarks that reflect that task and include adversarial examples.\nThird, measure not only accuracy but also false‑positive rate, latency, and cost per query.\n\nAdd a sanity‑check: run a small sample of real incidents through each model and compare outcomes.\nThis checklist helps you see whether a higher headline score translates into practical value.\n\nIn practice, I recommend documenting the benchmark sources, the evaluation metrics, and the trade‑offs before committing to any vendor.\nThat way you avoid being swayed by a single press release.",
+      "image_prompt": "A detailed illustration of a balanced scale weighing AI model performance metrics, with icons for accuracy, security, cost, and latency, set against a neutral tech background.",
+      "key_topic": "LLM evaluation framework",
+      "source_article": "Google says its latest cyber model outperforms competition from Anthropic and OpenAI - CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS08xUnBvLWxwQ1Z0REUtVnBrRzFqLWZ6ZUZwcENncXp6SlNGaHhZbEYxODAyRmxQVGFwUjFCMTlLOUNpNlp3cEt2dTZUc1cyVDdKX2oxODByejJ5WjBZVVVXYVZPam9qS2hyaVJYNUJGdVpsNFJBX3lQQWotWlc2YlJRV29QOE5xdGVIcmtnUEttZWVCUnF0WEVGTkJsdjAwRzlDdTd2SkxQTk1LVzljUFBQSFN2QWs1ekszM1RKY0pLR0NjVnc?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": [
+    {
+      "post_content": "A common mistake when setting up row‑level security in QuickSight is to grant the same dataset permission to every user group,\n thinking the filter will automatically apply.\n\nIn reality the filter rules have to be attached to each group explicitly.\n\nExample: you have a sales dashboard that shows data for East and West regions.\n\nYou create a CSV file that maps user names to their allowed region,\n and you upload it as a permission set.\n\nIf you forget to link that permission set to the “West‑Team” group,\n West users will still see East data.\n\nHere’s a quick checklist to avoid that:\n\n- Define a clear mapping file (user,\n region) and keep it up‑to‑date.\n\n- Import the file into QuickSight and assign it to the correct groups.\n\n- Test the view with a user from each group before publishing.\n\nThe most common pitfall is assuming the permission set inherits group membership automatically.\n\nA good rule of thumb: always validate the RLS view with at least one user from each role after any change.",
+      "image_prompt": "A modern data analytics dashboard on a computer screen showing AWS QuickSight visualizations. Overlaid are subtle lock icons and segmented rows representing row‑level security. In the background, a CSV file icon and user group symbols illustrate permission mapping. The scene is clean, professional, with a light blue and white color palette, focusing on clarity and data security concepts.",
+      "key_topic": "AWS QuickSight: Row-Level Security Implementation",
+      "topic": "AWS QuickSight",
+      "concept": "Row-Level Security Implementation",
+      "post_type": "concept"
+    }
+  ]
+}
