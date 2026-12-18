@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-18T08:08:12.717437",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "Choosing the right LLM architecture matters more than the brand name.\n\nGoogle's Gemini model recently launched to compete with OpenAI's ChatGPT, both offering similar conversational capabilities.\n\nThe key difference lies in how the models are built.\n\nGemini combines dense transformer layers with a sparse‑attention module that reduces compute for long inputs, while ChatGPT relies on a uniform dense stack.\n\nIn practice this means Gemini can handle longer documents at lower cost, but the trade‑off is more complex tuning.\n\nWhen you need to pick a model, use a simple checklist:\n\n1. Does the model support the data format (text, images, code) your product uses?\n\n2. How does latency compare on your typical request size?\n\n3. What is the per‑token cost at your expected volume?\n\n4. Are safety filters and audit logs provided out of the box?\n\n5. How easy is it to fine‑tune or prompt‑engineer for your domain?\n\nFact: Gemini’s architecture is publicly described as a hybrid dense‑sparse design. Interpretation: For many enterprise use‑cases the hybrid approach can lower inference spend without sacrificing quality.\n\nBased on this, run a short pilot with your own workload and measure latency, cost, and output quality before choosing a vendor.\n\nSource: Electronics Media.",
+      "image_prompt": "A clean professional illustration showing two AI model architectures side by side. On the left, a dense transformer stack labeled \"ChatGPT\". On the right, a hybrid dense‑sparse transformer labeled \"Gemini\" with a highlighted sparse‑attention module. Include simple icons for data flow, cost, and latency, using a muted color palette and clear labels.",
+      "key_topic": "LLM architecture comparison",
+      "source_article": "Google AI vs OpenAI How Gemini Competes with ChatGPT - Electronics Media",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91QnZNMjA3dnI4RFZ4cm9tS2FjdUJ3MEZUNTB3a196bzNDTmlvc1hGc1BPWGdhWjBpaUZYWXF0a3d6bERtV1RWbkxVdUF6UTU5czB4WTlCaktRVjh3OWhvUDZveVlvSVhCaHhycjFqUFgxSjQ?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": [
+    {
+      "post_content": "A lot of developers skip type hints when they first add them,\nand the code ends up looking like this:\n```python\n\ndef process(data):\n return data[\"value\"] * 2\n```\nThe function works,\nbut you lose autocomplete,\nsafety,\nand documentation benefits.\n\nType hints let you describe what each value should be,\nso tools like mypy can catch mismatches before runtime.\n\nExample:\n```python\nfrom typing import Dict\n\ndef process(data: Dict[str, int]) -> int:\n return data[\"value\"] * 2\n```\n\nKey points:\n- Write hints on arguments and return values,\nthey become part of the function signature.\n- Run a static analyzer (mypy, pyright) as part of your test suite,\nit will flag type errors early.\n- Keep hints accurate; avoid using `Any` as a shortcut,\nbecause it defeats the purpose.\n\nCommon mistake to avoid:\nadding a hint without importing the required type,\nwhich leads to NameError at import time.\n\nRule of thumb:\nadd type hints first,\nthen run mypy on every commit,\nand treat warnings as failures.",
+      "image_prompt": "A minimalist digital illustration showing a Python code editor window. The editor displays a function with type hints and static analysis warnings highlighted in the margin. Next to the code, a simple checklist graphic lists three items: 'Add hints to arguments and returns', 'Run mypy in CI', 'Avoid Any'. The color palette is soft blues and whites, with clean lines and a professional tech feel, suitable for a LinkedIn post about type hints and static analysis.",
+      "key_topic": "Python: Type Hints and Static Analysis",
+      "topic": "Python",
+      "concept": "Type Hints and Static Analysis",
+      "post_type": "concept"
+    }
+  ]
+}
