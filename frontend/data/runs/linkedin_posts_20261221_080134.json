@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-21T08:00:48.193107",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "Direct lesson: import raw SQL files straight into your TypeScript code.\nThis saves a step and keeps type safety.\n\nIn TypeScript 7.1 a new Content Mapper API was added.\nIt knows how to read .sql,\n.toml,\nand even .vue files as modules.\nYou can write `import query from './query.sql';`\nand the compiler treats the content as a string with proper typings.\n\nFor data pipelines, configuration often lives in TOML.\nNow you can `import config from './settings.toml';`\nand get a typed object without a separate parser step.\n\nVue components can also be imported for server‑side rendering or metadata extraction.\nThe API maps the file content based on its extension,\nso you don’t need custom loaders.\n\nPractical tip: add a `tsconfig.json` entry for the new mapper,\nand let your IDE show autocomplete for imported SQL snippets.\nIt makes the codebase cleaner and reduces runtime errors.\n\nOverall, the feature bridges the gap between code and data assets,\nmaking data engineers’ workflow smoother.",
+      "image_prompt": "A clean, modern developer workspace on a laptop screen showing TypeScript code with import statements for .sql, .toml, and .vue files, highlighted syntax, minimalistic UI, soft lighting, digital illustration style.",
+      "key_topic": "Content Mapper API",
+      "source_article": "TypeScript 7.1 adds Content Mapper API for native SQL, TOML, Vue imports - MLQ.ai",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnJUaXRiN1BMbEo2dURBMXBWWG8tTmNtYkpvYXZtZkVCVk12cHh5dkJjd1lxVTVpYkw0YTEtazFOZ3RoSjN6NUVYYlZYbXhkc2UyNzFHYTA4eVhYdDVQVk96SDgyVEVBTDRUTXY0QXIxeHZmQ25FVTNhUUlrRDc2V2czcEs4MnVJUVZfOE5vaG03d2pU?oc=5"
+    },
+    {
+      "post_content": "If you plan to extend an existing LLM, the first question should be about usage rights, not performance.\n\nAnthropic announced it will block its Claude model from being used to pre‑train new AI systems.\nThe company says the restriction is part of its licensing policy.\n\n[Fact] The block applies to any downstream model that tries to ingest Claude’s weights or outputs for further training.\n[Interpretation] This signals that model owners are treating their artifacts as intellectual property that can be enforced.\n\nGovernance of model reuse works like software licensing.\nYou need to identify the source, read the terms, verify allowed use cases, and document your compliance steps.\n\nA simple checklist:\n- Identify the model and its license.\n- Confirm whether the license permits further pre‑training.\n- Record any required attribution or revenue sharing.\n- Set up technical controls to block prohibited training pipelines.\n- Review the policy regularly as licenses evolve.\n\nApplying this checklist prevents costly legal setbacks and keeps development cycles predictable.\nMy recommendation: before you start any fine‑tuning project, run the checklist as a gate.",
+      "image_prompt": "A clean, modern illustration showing a stylized AI brain locked with a padlock, overlaid by a legal contract document, symbolizing model licensing and governance; muted corporate colors, minimalistic design, suitable for a professional tech article.",
+      "key_topic": "Model licensing governance",
+      "source_article": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": [
+    {
+      "post_content": "Imagine you run a short script that builds a list of one million integers,\n processes it,\n and then finishes.\n\nPython allocates memory for that list on the heap.\n When the function returns, the local variable that held the list goes out of scope.\n The reference count drops to zero and the garbage collector frees the memory.\n\nThat simple flow shows how memory management works under the hood.\n\nKey points:\n- Python uses reference counting as the first line of defense,\n freeing objects as soon as their count reaches zero.\n- The cyclic garbage collector runs periodically to clean up reference cycles that reference counting can’t resolve.\n- You can trigger a manual collection with the gc module if you need more control.\n\nCommon mistake to avoid:\nHolding onto large objects in global scopes or in long‑living containers,\n which prevents their reference count from reaching zero and leads to unnecessary memory pressure.\n\nA practical tip: when you know a big structure is no longer needed, delete the reference or reassign it to None,\n and let the collector do its job.\n\nWhat strategies have you found effective for spotting hidden memory leaks in Python?",
+      "image_prompt": "A clean, professional illustration depicting Python memory management. Show a heap area with blocks representing objects, arrows indicating reference counts pointing to each block, and a circular arrow representing the garbage collector cleaning up cyclic references. Use a muted color palette and clear labeling for \"Heap\", \"Reference Count\", and \"Garbage Collector\". The style should be simple, educational, and suitable for a LinkedIn post thumbnail.",
+      "key_topic": "Python: Memory Management and Garbage Collection",
+      "topic": "Python",
+      "concept": "Memory Management and Garbage Collection",
+      "post_type": "concept"
+    },
+    {
+      "post_content": "A lot of teams forget to version their schemas when they add new fields.\nThey push the change directly to production and hope downstream jobs will handle it.\n\nIn simple terms, schema evolution is the ability to change a table’s structure without breaking existing pipelines.\nExample: you have a clickstream table with columns user_id, event_time, and page_url.\nLater you need to capture device_type, so you add that column to the source and to the downstream tables.\n\n- Use a versioned schema registry so every change is tracked.\n- Apply backward‑compatible changes first,\n such as adding nullable columns.\n- When you need a breaking change, like renaming a column,\n create a new version and migrate data in a controlled window.\n\nA common mistake is to make a column non‑nullable in the middle of a pipeline, which immediately fails any older data.\n\nMy recommendation is to treat schema changes as code: review, version, and test them before they hit production.\nHow do you currently manage schema changes in your data stack?",
+      "image_prompt": "A clean, professional illustration of a data engineering environment showing a database schema evolving over time. The image includes a series of tables with version numbers, arrows indicating addition of new columns, and a highlighted versioned schema registry icon. Use a flat design style with muted blues and grays, subtle shadows, and clear labels. Emphasize the concept of backward‑compatible changes and controlled migration windows.",
+      "key_topic": "Data Engineering: Schema Evolution Strategies",
+      "topic": "Data Engineering",
+      "concept": "Schema Evolution Strategies",
+      "post_type": "concept"
+    }
+  ]
+}
