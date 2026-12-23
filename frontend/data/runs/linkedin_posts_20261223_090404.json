@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-23T09:02:32.002136",
+  "ai_provider": "groq",
+  "news_posts": [
+    {
+      "post_content": "Imagine you’re debugging a slow query on a local laptop,\nand you have to switch between a heavy client and a remote DB.\nNow picture having a browser‑based workbench that runs PostgreSQL 17 and DuckDB‑WASM side‑by‑side,\nletting you tune without leaving the page.\nThat’s what ExplainLab just released.\nThe tool opens a full PostgreSQL 17 instance in the browser,\nand also spins up DuckDB compiled to WebAssembly.\nYou can write, run, and profile SQL in the same window.\nFor data engineers it means quick prototyping without installing anything.\nYou can test new PostgreSQL features,\nthen compare them with DuckDB’s in‑memory engine,\nand see performance differences instantly.\nA practical tip is to start with DuckDB for exploratory analysis,\nthen move the same query to PostgreSQL 17 to validate against production syntax.\nBecause both run locally, you avoid network latency and can iterate faster.\nThe workbench also includes visual explain plans,\nso you get immediate feedback on indexes and join order.\nIf you’re looking for a lightweight sandbox for SQL tuning,\ngive the ExplainLab browser workbench a try.\nIt’s a simple way to experiment before committing changes to a real server.\nWhat’s the most useful browser‑based tool you’ve used for data work?",
+      "image_prompt": "A realistic illustration of a laptop open on a desk, showing a web browser split into two panels. The left panel displays a PostgreSQL 17 query editor with syntax‑highlighted SQL and a visual explain plan diagram. The right panel shows a DuckDB‑WASM console with query results and performance metrics. The UI is clean, with subtle blue and gray tones, and a modern, minimalist design. The background includes a coffee mug and a notebook, suggesting a casual work environment.",
+      "key_topic": "Browser SQL workbench",
+      "source_article": "Show HN ExplainLab  Browser PostgreSQL 17 and DuckDB-WASM SQL Tuning Workbench",
+      "source_url": "https://explainlab.dovafy.com/"
+    },
+    {
+      "post_content": "With the release of new Anthropic and OpenAI models that can generate more sophisticated code, security teams can safely harness these capabilities for defensive training. One practical approach is to use the model to create realistic phishing email samples for a tabletop exercise. Checklist:\n1. Define the attack vector (e.g., spear‑phishing, malicious attachment).\n2. Prompt the model to draft an email using the target’s industry jargon and recent news.\n3. Review the output for realism and remove any unsafe instructions.\n4. Deploy the sample to a controlled group and measure detection rates.\n5. Debrief participants, highlighting the cues that led to successful identification.\nBy treating the AI as a “red‑team assistant,” organizations can improve their awareness without exposing live systems to actual threats. The key is to keep the interaction in a sandbox, enforce strict review, and use the generated content only for training purposes.",
+      "image_prompt": "A split-screen illustration: on the left, an AI chatbot window generating a phishing email draft on a laptop; on the right, a security analyst reviewing the draft on a monitor with a checklist overlay, emphasizing safe, sandboxed usage.",
+      "key_topic": "AI-assisted phishing simulation for security training",
+      "source_article": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+      "post_type": "ai_news",
+      "content_category": "AI / LLM"
+    }
+  ],
+  "concept_posts": []
+}
